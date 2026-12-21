@@ -1,0 +1,45 @@
+[
+  {
+    "source_filename": "invoice-102.png",
+    "extracted_fields": {
+      "invoice_number": "TNM-102",
+      "vendor": "Beta Print Studio",
+      "invoice_date": "2026-10-02",
+      "currency": "INR",
+      "subtotal": "500.00",
+      "tax": "270.00",
+      "total": "1770.00",
+      "source_filename": "invoice-102.png",
+      "raw_ocr_text": "SYNTHETIC °\n\nTEST INVOICE\n\nInvoice: TNM-102\n\nVendor: Beta Print Studio\n\nDate: 2026-10-02\n\nCurrency:\n\nNR\n\nSubtotal:\n\n500.00\n\nTax: 270.00\n\nTotal: 1770.00\n"
+    },
+    "validation_status": "needs_review",
+    "duplicate_status": false,
+    "processing_status": "needs_review",
+    "review_reasons": [
+      "Subtotal + tax does not equal total (difference: 1000.00; tolerance: 0.01)"
+    ],
+    "invoice_database_id": null
+  },
+  {
+    "source_filename": "invoice-103-review.png",
+    "extracted_fields": {
+      "invoice_number": "TNM-103",
+      "vendor": "Gamma Paper Co",
+      "invoice_date": null,
+      "currency": "INR",
+      "subtotal": "1000.00",
+      "tax": "180.00",
+      "total": "1170.00",
+      "source_filename": "invoice-103-review.png",
+      "raw_ocr_text": "SYNTHETIC TEST INVOICE\nInvoice: TNM-103\nVendor: Gamma Paper Co\nDate: [not supplied]\nCurrency: INR\nSubtotal: 1000.00\n\nTax: 180.00\n\nTotal: 1170.00\n"
+    },
+    "validation_status": "needs_review",
+    "duplicate_status": false,
+    "processing_status": "needs_review",
+    "review_reasons": [
+      "Missing or invalid invoice date",
+      "Subtotal + tax does not equal total (difference: 10.00; tolerance: 0.01)"
+    ],
+    "invoice_database_id": null
+  }
+]

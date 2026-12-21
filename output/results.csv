@@ -1,0 +1,5 @@
+﻿source_filename,invoice_number,vendor,invoice_date,currency,subtotal,tax,total,validation_status,duplicate_status,processing_status,review_reasons,invoice_database_id
+invoice-101-copy.png,TNM-101,ACME OFFICE SUPPLIES,2026-10-01,INR,1200.50,216.09,1416.59,valid,True,duplicate,,1
+invoice-101.png,TNM-101,Acme Office Supplies,2026-10-01,INR,1200.50,216.09,1416.59,valid,True,duplicate,,1
+invoice-102.png,TNM-102,Beta Print Studio,2026-10-02,INR,500.00,270.00,1770.00,needs_review,False,needs_review,Subtotal + tax does not equal total (difference: 1000.00; tolerance: 0.01),
+invoice-103-review.png,TNM-103,Gamma Paper Co,,INR,1000.00,180.00,1170.00,needs_review,False,needs_review,Missing or invalid invoice date; Subtotal + tax does not equal total (difference: 10.00; tolerance: 0.01),
